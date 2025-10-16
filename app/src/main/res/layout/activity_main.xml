@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:background="@color/white"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/titleText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🌅 Image Viewer"
+        android:textSize="26sp"
+        android:textColor="@color/purple_700"
+        android:fontFamily="sans-serif-medium"
+        android:layout_marginBottom="12dp" />
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="300dp"
+        android:layout_height="300dp"
+        android:scaleType="centerCrop"
+        android:background="@drawable/rounded_bg"
+        android:padding="2dp"
+        android:layout_marginBottom="8dp"
+        android:contentDescription="Displayed image" />
+
+    <TextView
+        android:id="@+id/imageLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/purple_500"
+        android:textSize="18sp"
+        android:layout_marginBottom="16dp"
+        android:text="City View" />
+
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/btnPrev"
+            android:layout_width="150dp"
+            android:layout_height="wrap_content"
+            android:text="← PREVIOUS"
+            android:backgroundTint="@color/purple_700"
+            android:textColor="@color/white"
+            android:layout_margin="8dp"/>
+
+        <Button
+            android:id="@+id/btnNext"
+            android:layout_width="150dp"
+            android:layout_height="wrap_content"
+            android:text="NEXT →"
+            android:backgroundTint="@color/purple_700"
+            android:textColor="@color/white"
+            android:layout_margin="8dp"/>
+    </LinearLayout>
+
+</LinearLayout>
